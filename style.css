@@ -1,0 +1,47 @@
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    color: #333;
+    background-color: #fff;
+}
+
+header {
+    padding: 40px;
+    text-align: center;
+    letter-spacing: 0.2em;
+}
+
+.project-info {
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+    padding: 0 20px;
+    text-align: left;
+}
+
+.project-info h1 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* 写真同士の間隔 */
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    /* モノクロにしたい場合は下の行のコメントアウトを外してください */
+    /* filter: grayscale(100%); */
+}
+
+footer {
+    padding: 100px 20px 40px;
+    text-align: center;
+    font-size: 12px;
+}
